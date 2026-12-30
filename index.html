@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>竞法观 · 反垄断法知识库</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a href="index.html" class="brand" aria-label="竞法观首页">
+        <span class="brand-mark">竞</span><span class="brand-name">竞法观</span>
+      </a>
+      <div class="search-wrap">
+        <label for="query" class="sr-only">全文搜索</label>
+        <span class="search-hint" aria-hidden="true"></span>
+        <input id="query" type="search" placeholder="搜索案例名称、法条全文、知识点…" autocomplete="off">
+        <span class="search-shortcut" aria-hidden="true">/</span>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="overview" aria-label="知识库数据概览">
+      <div class="overview-copy">
+        <p class="overview-context">2022—2026 年人民法院典型案例</p>
+        <h1>反垄断法知识库</h1>
+        <p class="overview-description">从案例追溯法条，按知识点比较裁判理由。</p>
+      </div>
+      <svg class="balance" aria-hidden="true" viewBox="0 0 240 120" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round">
+        <circle cx="120" cy="66" r="56" stroke="#d9c396" stroke-dasharray="2 4"/>
+        <path d="M120 10V102M95 106H145M107 101H133M40 37Q75 38 120 24Q165 38 200 37M55 37L30 80H80ZM185 37L160 80H210Z"/>
+        <path d="M30 80Q55 109 80 80M160 80Q185 109 210 80" fill="#c7ded6"/>
+        <circle cx="120" cy="24" r="5" fill="#bb8744" stroke="white"/>
+      </svg>
+      <div id="stats" class="stats"></div>
+    </section>
+    <div class="workspace">
+      <aside class="browser panel">
+        <div class="browser-heading"><h2>资料目录</h2><span id="counts" class="counts" aria-live="polite"></span></div>
+        <nav id="tabs" aria-label="浏览类型" class="tabs"></nav>
+        <div id="filters" class="filters"></div>
+        <div id="list" class="list"></div>
+      </aside>
+      <article class="panel detail" id="detail" aria-live="polite"></article>
+      <aside class="panel graph-panel">
+        <div class="graph-heading"><h2>关联图谱</h2><button id="graph-expand" class="graph-expand" type="button">放大图谱 ⤢</button></div>
+        <div id="graph-content">
+          <div id="graph-note" class="graph-note"></div>
+          <div id="graph-legend" class="legend" aria-label="筛选图谱节点"></div>
+          <div id="graph" class="graph"></div>
+          <div id="graph-controls" class="graph-controls"></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <dialog id="graph-dialog" class="graph-dialog" aria-labelledby="graph-dialog-title">
+    <div class="graph-dialog-header">
+      <h2 id="graph-dialog-title">关联图谱</h2>
+      <button id="graph-close" type="button" class="graph-expand">关闭 ×</button>
+    </div>
+    <div id="graph-expanded-host"></div>
+  </dialog>
+  <script src="site-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
